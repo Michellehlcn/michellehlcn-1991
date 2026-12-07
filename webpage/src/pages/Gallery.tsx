@@ -21,6 +21,13 @@ const Gallery: NextPage = () => {
       image: "/arts/art-1.jpg",
       category: "Landscape",
     },
+        {
+      id: "art-24.jpg",
+      title: "Waves in Motion",
+      description: "Dynamic ocean energy captured in motion blur.",
+      image: "/arts/art-24.jpg",
+      category: "Photography",
+    },
     {
       id: "art-2.jpg",
       title: "Urban Contrast",
@@ -63,6 +70,7 @@ const Gallery: NextPage = () => {
       image: "/arts/art-15.png",
       category: "Photography",
     },
+   
      {
       id: "art-16.png",
       title: "Waves in Motion",
@@ -175,10 +183,12 @@ const Gallery: NextPage = () => {
       image: "/arts/art-23.jpg",
       category: "Photography",
     },
+ 
+
 
   ];
   return (
-    <main className="mx-auto max-w-[1960px] p-4 ">
+    <main className="mx-auto max-w-[1960px] p-12" >
       
       <div className="columns-1 gap-4 sm:columns-2 xl:columns-3 2xl:columns-4 ">
         <div style={{ backgroundColor: "#fffbed" }} className=" after:content relative mb-5 flex h-[629px] flex-col items-center justify-end gap-4 overflow-hidden rounded-lg bg-white/10 px-6 pb-16 pt-64 text-center text-white shadow-highlight after:pointer-events-none after:absolute after:inset-0 after:rounded-lg after:shadow-highlight lg:pt-0 ">
